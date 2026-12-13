@@ -8,5 +8,5 @@ pydub>=0.25
 python-dotenv>=1.0
 numpy>=1.26
 scipy>=1.11
-# Off-air monitor with a real RTL-SDR stick (optional, install when the stick arrives):
+# Off-air monitor with a real RTL-SDR stick
 #   pip install pyrtlsdr pyrtlsdrlib
